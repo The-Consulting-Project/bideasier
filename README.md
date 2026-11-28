@@ -8,6 +8,10 @@
 
 [Read how Stephen Baughn is building BidEasier](CASE-STUDY.md): the problem, scope decisions, engineering progress, and path toward launch.
 
+## Explore the product
+
+[Short workflow walkthrough](WALKTHROUGH.md) · [Architecture and decisions](ARCHITECTURE.md) · [Dated progress](PROGRESS.md)
+
 ## Application screenshots
 
 Preview of the application at [bideasier.theconsultingproject.com](https://bideasier.theconsultingproject.com). Screens reflect the application as captured on November 28, 2026; displayed counts and interface details may change. Public launch updates remain at [bideasier.com](https://bideasier.com).
