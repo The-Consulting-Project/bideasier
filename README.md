@@ -1,6 +1,6 @@
 # BidEasier
 
-**Government contracting intelligence for small businesses and federal business development teams.**
+**Federal opportunity discovery and capture for small businesses and consultants.**
 
 **Preparing for launch.** [Join the early-access waitlist](https://bideasier.com).
 
@@ -26,16 +26,14 @@ Search opportunities and narrow the results using department, set-aside, contrac
 
 ## What we're building
 
-Federal contracting teams need to find relevant opportunities, understand the market, manage relationships, and prepare proposals. BidEasier is being built to connect that work in one platform.
-
-Planned capabilities include:
+The first release focuses on a complete discovery and capture workflow:
 
 - Opportunity discovery using SAM.gov data
-- A CRM for agencies, accounts, and contracting contacts
-- Market and competitive intelligence from historical award data
-- AI-assisted proposal drafting
+- Pipeline tracking
+- Government and organization contacts
+- Opportunity document organization
 
-The product website describes the planned offering and current launch status.
+AI features, including proposal assistance, are planned for later. Historical market research is part of the wider product direction. Development milestones and launch readiness are described in the [founder case study](CASE-STUDY.md).
 
 ## Built by The Consulting Project
 
