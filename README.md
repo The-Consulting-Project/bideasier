@@ -4,6 +4,22 @@
 
 **Preparing for launch.** [Join the early-access waitlist](https://bideasier.com).
 
+## Application screenshots
+
+Preview of the application at [bideasier.theconsultingproject.com](https://bideasier.theconsultingproject.com). Screens reflect the application as captured on November 28, 2026; displayed counts and interface details may change. Public launch updates remain at [bideasier.com](https://bideasier.com).
+
+### Opportunity discovery
+
+The opportunity workspace provides entry points to active opportunities, recent awards, and historical contract research.
+
+![BidEasier government contract opportunities workspace](screenshots/bideasier-dashboard.jpg)
+
+### Search and qualification
+
+Search opportunities and narrow the results using department, set-aside, contract value, agency, NAICS, and PSC filters.
+
+![BidEasier active opportunity search and advanced filters](screenshots/bideasier-opportunities.jpg)
+
 ## What we're building
 
 Federal contracting teams need to find relevant opportunities, understand the market, manage relationships, and prepare proposals. BidEasier is being built to connect that work in one platform.
