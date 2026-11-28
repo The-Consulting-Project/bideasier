@@ -4,6 +4,10 @@
 
 **Preparing for launch.** [Join the early-access waitlist](https://bideasier.com).
 
+## Founder case study
+
+[Read how Stephen Baughn is building BidEasier](CASE-STUDY.md): the problem, scope decisions, engineering progress, and path toward launch.
+
 ## Application screenshots
 
 Preview of the application at [bideasier.theconsultingproject.com](https://bideasier.theconsultingproject.com). Screens reflect the application as captured on November 28, 2026; displayed counts and interface details may change. Public launch updates remain at [bideasier.com](https://bideasier.com).
